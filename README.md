@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Luis%20Roberto%20Balde%C3%B3n%20Sarmiento&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Applied%20Cybersecurity%20%7C%20EDR%20%7C%20Purple%20Team&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nakano-04&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Applied%20Cybersecurity%20%7C%20EDR%20%7C%20Red%20Team&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=800&lines=Security+Software+Engineer+%28junior%29;Adversary+Emulation+%7C+Detection+Engineering;Building+EDR%2C+SIEM+%26+Purple+Team+tooling;%22Measure+your+defenses+by+emulating+the+adversary%22" alt="Typing SVG" />
@@ -37,7 +37,7 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Sobre mí
 
 ```yaml
-name: Luis Roberto Baldeón Sarmiento
+name: Nakano-04
 role: Security Software Engineer junior
 location: Lima, Perú 🇵🇪
 education: UCSUR - 7th semester (2023 – present)
@@ -239,7 +239,7 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
     <td colspan="2" valign="top">
       <h3>🔐 BYOTC - Bring Your Own Trusted Certificate</h3>
       <p><em>Investigación sobre la decisión de confianza mTLS del C2-DECT y su medición auditable</em></p>
-      <p><strong>Creado por <a href="https://github.com/Nakano-04">Nakano-04 (Luis Roberto Baldeón Sarmiento)</a></strong> - investigación propia.</p>
+      <p><strong>Creado por <a href="https://github.com/Nakano-04">Nakano-04</a></strong> - investigación propia.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Research-1.0.0-800080?style=flat-square&logo=semver&logoColor=white" />
