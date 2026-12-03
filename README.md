@@ -40,7 +40,7 @@
 name: Luis Roberto Baldeón Sarmiento
 role: Security Software Engineer junior
 location: Lima, Perú 🇵🇪
-education: UCSUR — 7th semester (2023 – present)
+education: UCSUR - 7th semester (2023 – present)
 experience: +4 años como desarrollador de software (BTR UNICON, desde 07/2021)
 focus:
   - Adversary Emulation (purple team)
@@ -237,9 +237,9 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🔐 BYOTC — Bring Your Own Trusted Certificate</h3>
+      <h3>🔐 BYOTC - Bring Your Own Trusted Certificate</h3>
       <p><em>Investigación sobre la decisión de confianza mTLS del C2-DECT y su medición auditable</em></p>
-      <p><strong>Creado por <a href="https://github.com/Nakano-04">Nakano-04 (Luis Roberto Baldeón Sarmiento)</a></strong> — investigación propia.</p>
+      <p><strong>Creado por <a href="https://github.com/Nakano-04">Nakano-04 (Luis Roberto Baldeón Sarmiento)</a></strong> - investigación propia.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Research-1.0.0-800080?style=flat-square&logo=semver&logoColor=white" />
@@ -338,7 +338,7 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
 "No puedes defender lo que no puedes detectar,
 y no puedes detectar lo que no puedes emular."
 
-— Enfoque purple team aplicado a cada proyecto
+- Enfoque purple team aplicado a cada proyecto
 
 </div>
 
