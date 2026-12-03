@@ -7,7 +7,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Luis%20Roberto%20Balde%C3%B3n%20Sarmiento&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Applied%20Cybersecurity%20%7C%20EDR%20%7C%20Purple%20Team&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=800&lines=Business+%26+Systems+Engineering+Student;Adversary+Emulation+%7C+Detection+Engineering;Building+EDR%2C+SIEM+%26+Purple+Team+tooling;%22Measure+your+defenses+by+emulating+the+adversary%22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=800&lines=Security+Software+Engineer+%28junior%29;Adversary+Emulation+%7C+Detection+Engineering;Building+EDR%2C+SIEM+%26+Purple+Team+tooling;%22Measure+your+defenses+by+emulating+the+adversary%22" alt="Typing SVG" />
 </a>
 
 <!-- Badges de identidad -->
@@ -38,7 +38,7 @@
 
 ```yaml
 name: Luis Roberto Baldeón Sarmiento
-role: Business & Systems Engineering Student | Applied Cybersecurity
+role: Security Software Engineer junior
 location: Lima, Perú 🇵🇪
 education: UCSUR — 7th semester (2023 – present)
 experience: +4 años como desarrollador de software (BTR UNICON, desde 07/2021)
@@ -231,6 +231,26 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
         <li>📊 Resultado: -Oz reduce 48.5% (7,348 B → 3,781 B)</li>
       </ul>
       <a href="https://github.com/Nakano-04/isla-estabilidad">
+        <img src="https://img.shields.io/badge/Ver%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🔐 BYOTC — Bring Your Own Trusted Certificate</h3>
+      <p><em>Investigación sobre la decisión de confianza mTLS del C2-DECT y su medición auditable</em></p>
+      <p><strong>Creado por <a href="https://github.com/Nakano-04">Nakano-04 (Luis Roberto Baldeón Sarmiento)</a></strong> — investigación propia.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Research-1.0.0-800080?style=flat-square&logo=semver&logoColor=white" />
+      </p>
+      <ul>
+        <li>🔎 Hallazgo <strong>BYOTC-SAN</strong>: la allowlist de SAN compara solo <code>DNSNames</code>, no <code>IPAddresses</code> ni <code>URIs</code></li>
+        <li>📏 Ciclo de investigación reproducible en 7 estados (<code>states/</code>): primitiva → explotar → validar → efecto emulado real → medición → auditoría → publicación</li>
+        <li>🛡️ Auditoría sin tocar TLS ni generar certificados: <code>byotc_audit.py</code>, <code>byotc_audit_zig</code>, <code>footprint_zig</code>, <code>verify_manifest_zig</code></li>
+        <li>⚖️ Análisis, protocolos y resultados verificables; uso exclusivo en laboratorio aislado con RoE firmada</li>
+      </ul>
+      <a href="https://github.com/Nakano-04/byotc">
         <img src="https://img.shields.io/badge/Ver%20Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
       </a>
     </td>
