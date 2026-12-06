@@ -66,10 +66,10 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Nakano-04&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&border_radius=10" width="100%" />
+      <img src="https://raw.githubusercontent.com/Nakano-04/Nakano-04/main/stats.svg" width="100%" />
     </td>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nakano-04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=c9d1d9&border_radius=10&langs_count=8" width="100%" />
+      <img src="https://raw.githubusercontent.com/Nakano-04/Nakano-04/main/top-langs.svg" width="100%" />
     </td>
   </tr>
   <tr>
