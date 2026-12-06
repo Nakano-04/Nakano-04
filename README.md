@@ -88,7 +88,7 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
 
 <div align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nakano-04&custom_title=Actividad%20de%20Contribuci%C3%B3n&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B35&area=true&area_color=00D9FF&hide_border=true&radius=10" width="100%" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nakano-04&custom_title=Actividad%20de%20Contribuci%C3%B3n&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B35&area=true&area_color=00D9FF&hide_border=true&radius=10" width="100%" />
   </a>
 </div>
 
@@ -96,7 +96,7 @@ goal: Junior role in Detection Engineering / EDR-SIEM / Purple Team
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Nakano-04&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" width="100%" />
+    <img src="https://raw.githubusercontent.com/Nakano-04/Nakano-04/main/trophy.svg" width="100%" />
   </a>
 </div>
 
